@@ -1,6 +1,6 @@
 Welcome to the MixedEmotions wiki!
 
-[Architecture](https://github.com/MixedEmotions/MixedEmotions/wiki/MixedEmotions-Architecture)
+[Architecture](https://github.com/canademar/MixedEmotions/wiki/MixedEmotions-Architecture)
 
 [Proprietary Modules](https://github.com/MixedEmotions/MixedEmotions/wiki/Proprietary-Modules)
 
