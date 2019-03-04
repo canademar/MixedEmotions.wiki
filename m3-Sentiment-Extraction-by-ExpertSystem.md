@@ -1,0 +1,1 @@
+External service provided with a REST interface. More information can be found in https://developer.cogitoapi.com/docs.
